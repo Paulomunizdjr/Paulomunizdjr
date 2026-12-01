@@ -2,11 +2,11 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00A8E8&center=true&vCenter=true&width=750&lines=Computer+Science+Student+%40+UNIPAMPA;Python%2C+Django+%26+JavaScript+Developer;Linux%2C+Docker+%26+C+Enthusiast;Exploring+Machine+Learning+%26+Edge+AI)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00A8E8&center=true&vCenter=true&width=750&lines=Computer+Science+Student+%40+UNIPAMPA;Software+Developer+%40+Abaconta;Python%2C+Django+%26+JavaScript+Developer;Linux%2C+Docker+%26+Edge+AI+Enthusiast)](https://git.io/typing-svg)
 
 <br/>
 
-[![Open to Opportunities](https://img.shields.io/badge/OPEN%20TO-OPPORTUNITIES-0D80BF?style=for-the-badge&labelColor=0A0A0A)](https://github.com/Paulomunizdjr)
+[![Abaconta](https://img.shields.io/badge/WORKING%20AT-ABACONTA-0D80BF?style=for-the-badge&labelColor=0A0A0A)](https://github.com/Paulomunizdjr)
 [![Profile Views](https://komarev.com/ghpvc/?username=Paulomunizdjr&label=PROFILE%20VIEWS&color=0B4F7A&style=for-the-badge)](https://github.com/Paulomunizdjr)
 [![GitHub](https://img.shields.io/badge/GITHUB-Paulomunizdjr-0A0A0A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Paulomunizdjr)
 
@@ -22,11 +22,9 @@ Olá! Meu nome é **Paulo Cesar Pereira Dias Junior** e sou estudante de **Ciên
 
 Estou construindo minha trajetória na área de desenvolvimento de software e computação, com foco em **desenvolvimento Back-End com Python e Django**, **JavaScript**, **programação em C** e ambientes baseados em **Linux e Docker**.
 
-Atualmente, venho aprofundando meus conhecimentos em **arquitetura web, bancos de dados relacionais (PostgreSQL), testes automatizados, conteinerização e desempenho de sistemas**, além de desenvolver pesquisas acadêmicas envolvendo **Machine Learning na borda (Edge AI)** e **Sistemas Operacionais**.
+Atualmente, trabalho na **Abaconta**, atuando no desenvolvimento e evolução de sistemas web em produção, ao mesmo tempo em que aprofundo meus conhecimentos em **arquitetura web, bancos de dados relacionais (PostgreSQL), testes automatizados, conteinerização e desempenho de sistemas**, além de desenvolver pesquisas acadêmicas envolvendo **Machine Learning na borda (Edge AI)** e **Sistemas Operacionais**.
 
-Meu objetivo é transformar a base teórica da graduação em soluções reais, bem estruturadas e escaláveis, evoluindo continuamente como desenvolvedor.
-
-Atualmente, estou aberto a **oportunidades de estágio, projetos colaborativos e desafios na área de desenvolvimento de software**.
+Meu objetivo é unir a experiência prática no mercado com a base teórica da graduação para construir soluções reais, seguras e escaláveis, evoluindo continuamente como desenvolvedor.
 
 ### 🇺🇸 English
 
@@ -34,11 +32,9 @@ Hello! My name is **Paulo Cesar Pereira Dias Junior**, and I am a **Computer Sci
 
 I am building my path in software development and computing, focusing on **Back-End development with Python and Django**, **JavaScript**, **C programming**, and **Linux/Docker** environments.
 
-Currently, I am strengthening my skills in **web architecture, relational databases (PostgreSQL), automated testing, containerization, and systems performance**, while also conducting academic research on **Machine Learning at the Edge (Edge AI)** and **Operating Systems**.
+Currently, I work at **Abaconta**, contributing to the development and maintenance of production web systems, while strengthening my skills in **web architecture, relational databases (PostgreSQL), automated testing, containerization, and systems performance**, alongside academic research on **Machine Learning at the Edge (Edge AI)** and **Operating Systems**.
 
-My goal is to turn academic knowledge into practical, clean, and reliable software solutions while continuously growing as a developer.
-
-I am currently open to **internships, collaborative projects, and software engineering opportunities**.
+My goal is to combine hands-on industry experience with academic foundations to build practical, clean, and reliable software solutions while continuously growing as a developer.
 
 ---
 
@@ -131,6 +127,18 @@ Campus Alegrete — Rio Grande do Sul, Brazil.
 
 ---
 
+## Professional Experience
+
+### Software Developer — Abaconta
+
+**Atual / Present**
+
+- Development and maintenance of production web applications using **Python, Django and JavaScript**.
+- Bug investigation, root-cause analysis and delivery of reliable fixes with automated tests.
+- Focus on software security, multi-tenancy, query optimization and clean code practices.
+
+---
+
 ## Interests
 
 <div align="center">
@@ -154,9 +162,9 @@ Campus Alegrete — Rio Grande do Sul, Brazil.
 
 <br/>
 
-**Currently open to internship and software development opportunities.**
+**Always open to connecting, exchanging knowledge, and collaborating on challenging projects.**
 
-**Atualmente aberto a oportunidades de estágio e desenvolvimento de software.**
+**Sempre aberto a conexões, troca de conhecimento e colaboração em projetos desafiadores.**
 
 </div>
 
