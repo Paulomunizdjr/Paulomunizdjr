@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:0A0A0A,50:0B4F7A,100:0D80BF&height=170&section=header&text=Paulo%20Cesar&fontSize=44&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Computer%20Science%20Student%20%7C%20Back-End%20%26%20Systems%20Developer&descAlignY=68&descSize=16" alt="Paulo Cesar Header"/>
+<img width="100%" src="./assets/header.svg" alt="Paulo Cesar Header"/>
 
 <div align="center">
 
@@ -210,4 +210,4 @@ Campus Alegrete — Rio Grande do Sul, Brazil.
 
 <br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:0D80BF,50:0B4F7A,100:0A0A0A&height=80&section=footer" alt="Footer"/>
+<img width="100%" src="./assets/footer.svg" alt="Footer"/>
